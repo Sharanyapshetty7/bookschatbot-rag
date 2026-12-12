@@ -1,0 +1,51 @@
+# Vision RAG project dependencies
+# Recommended Python: 3.11
+#
+
+# Core LLM APIs
+google-genai
+mistralai
+
+# LangChain RAG framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain_huggingface
+# Vector database
+chromadb
+
+# Embeddings (local text embeddings; API embeddings can be used instead)
+sentence-transformers
+
+# Document loading and parsing
+pypdf
+pymupdf
+python-docx
+beautifulsoup4
+unstructured
+
+# Image handling / vision preprocessing
+Pillow
+opencv-python
+# pytesseract is optional; it also requires the separate Tesseract OCR
+# application to be installed on your operating system.
+pytesseract
+
+# Data handling
+numpy
+pandas
+
+# App interface
+streamlit
+
+# Environment variables, validation, and HTTP utilities
+python-dotenv
+pydantic
+requests
+httpx
+
+# Optional: notebooks and development
+jupyter
+ipykernel
